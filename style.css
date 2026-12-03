@@ -1,0 +1,386 @@
+body{
+    background-color: lightblue;
+}
+
+.logo{
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  height: 100vh;         
+  width: 100%;   
+}
+
+.logo1,
+.logo2,
+.logo3,
+.logo4,
+.logo5,
+.logo6,
+.logo7,
+.logo8,
+.logo9,
+.logo10 {
+  position: fixed;
+  top: 15px;       
+  left: 15px;    
+  z-index: 1000;   
+}
+
+.logo1 img {
+  width: 500px; 
+  height: auto;  
+  display: block;
+}
+
+
+.logo1 img,
+.logo2 img,
+.logo3 img,
+.logo4 img,
+.logo5 img,
+.logo6 img,
+.logo7 img,
+.logo8 img,
+.logo9 img,
+.logo10 img {
+  width: 500px;
+  height: auto;
+  display: block;
+}
+
+
+ .modules {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 50px;
+
+
+}
+
+.module {
+   width: 40%;
+    height: 150px;
+
+    background-color:lightblue;
+
+    
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+
+
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.35);
+    cursor:pointer;
+    text-decoration: none;
+    color:rgb(31, 31, 121);
+}
+
+.module:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.35);
+    color:red;
+} 
+
+
+.no1,
+.no2,
+.no3,
+.no4{
+    text-align: center;
+}
+
+
+
+/* bgimg */
+
+.module1-page {
+    position: relative;
+    z-index: 0;
+}
+
+.module1-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/luffy.webp"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.8;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module2-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module2-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/zoro2.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module3-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module3-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/nami5.jpg"); 
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module4-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module4-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/ussop2.png"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module5-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module5-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/sanji3.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module6-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module6-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/chopper2.jfif"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module7-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module7-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/nicorobin.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module8-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module8-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/franky2.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module9-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module9-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/brook.jfif"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.module10-page{
+    position: relative;
+    z-index: 0;
+}
+
+.module10-page::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/jinbe.jfif"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.onepiece{
+    position: relative;
+    z-index: 0;
+}
+
+.onepiece::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/onepiece.png"); 
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1.0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+
+h1 {
+    text-align: center;
+    margin-top: 200px;
+    margin-bottom: 100px;
+    font-style: italic;
+}
+
+h1{
+    line-height: 1.6;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    
+}
+h1:hover{
+ transform: translateY(-3px);
+ background-color: gold;
+
+
+
+}
+
+
+.no1:hover{
+     color: white
+}
+
+.no2:hover{
+    color: white
+
+}
+.no3:hover{
+    color: white
+
+}
+.no4:hover{
+    color: white
+
+}
+.mh:hover{
+    color: white;
+    
+}
+
+.mh {
+    text-align: left;
+    max-width: 800px;
+    margin: 40px auto 15px auto; 
+}
+
+.par{
+    margin-bottom: 18px;
+    line-height: 1.6;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+.par:hover{
+ transform: translateY(-3px);
+ background-color: rgba(255, 255, 255, 0.9);
+
+
+}
+
+.learned {
+    max-width: 800px;       
+    margin: 20px auto 50px auto; 
+    text-align: justify;    
+    font-size: 20px;
+}
+
+.learned p {
+    margin-bottom: 18px;    
+    line-height: 1.6;      
+}
+
+
+
+
+
+
+
+
+
+
